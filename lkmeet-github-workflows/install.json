@@ -1,0 +1,14 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/.github/workflows/sync-to-production.yaml",
+      "to": ".github/workflows/sync-to-production.yaml"
+    },
+    {
+      "from": "src/.github/workflows/test.yaml",
+      "to": ".github/workflows/test.yaml"
+    }
+  ],
+  "env_required": []
+}

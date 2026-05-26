@@ -1,0 +1,30 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/lib/client-utils.ts",
+      "to": "src/lib/client-utils.ts"
+    },
+    {
+      "from": "src/lib/getLiveKitURL.test.ts",
+      "to": "src/lib/livekit-url.test.ts"
+    },
+    {
+      "from": "src/lib/getLiveKitURL.ts",
+      "to": "src/lib/livekit-url.ts"
+    },
+    {
+      "from": "src/lib/types.ts",
+      "to": "src/lib/types.ts"
+    },
+    {
+      "from": "src/lib/usePerfomanceOptimiser.ts",
+      "to": "src/hooks/use-performance-optimiser.ts"
+    },
+    {
+      "from": "src/lib/useSetupE2EE.ts",
+      "to": "src/hooks/use-e2ee-setup.ts"
+    }
+  ],
+  "env_required": []
+}

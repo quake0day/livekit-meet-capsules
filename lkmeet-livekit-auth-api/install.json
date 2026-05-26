@@ -1,0 +1,14 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/app/api/connection-details/route.ts",
+      "to": "src/api/connection-details/route.ts"
+    }
+  ],
+  "env_required": [
+    "LIVEKIT_API_KEY",
+    "LIVEKIT_API_SECRET",
+    "LIVEKIT_URL"
+  ]
+}

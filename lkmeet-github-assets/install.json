@@ -1,0 +1,26 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/.github/assets/livekit-mark.png",
+      "to": ".github/assets/livekit-mark.png"
+    },
+    {
+      "from": "src/.github/assets/livekit-meet.jpg",
+      "to": ".github/assets/livekit-meet.jpg"
+    },
+    {
+      "from": "src/.github/assets/template-dark.webp",
+      "to": ".github/assets/template-dark.webp"
+    },
+    {
+      "from": "src/.github/assets/template-graphic.svg",
+      "to": ".github/assets/template-graphic.svg"
+    },
+    {
+      "from": "src/.github/assets/template-light.webp",
+      "to": ".github/assets/template-light.webp"
+    }
+  ],
+  "env_required": []
+}

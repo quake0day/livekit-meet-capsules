@@ -1,0 +1,14 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/public/background-images/ali-kazal-tbw_KQE3Cbg-unsplash.jpg",
+      "to": "public/background-images/ali-kazal-tbw_KQE3Cbg-unsplash.jpg"
+    },
+    {
+      "from": "src/public/background-images/samantha-gades-BlIhVfXbi9s-unsplash.jpg",
+      "to": "public/background-images/samantha-gades-BlIhVfXbi9s-unsplash.jpg"
+    }
+  ],
+  "env_required": []
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/app/layout.tsx",
+      "to": "src/app/layout.tsx"
+    },
+    {
+      "from": "src/public/favicon.ico",
+      "to": "public/favicon.ico"
+    },
+    {
+      "from": "src/public/images/livekit-apple-touch.png",
+      "to": "public/images/livekit-apple-touch.png"
+    },
+    {
+      "from": "src/public/images/livekit-meet-open-graph.png",
+      "to": "public/images/livekit-meet-open-graph.png"
+    },
+    {
+      "from": "src/public/images/livekit-safari-pinned-tab.svg",
+      "to": "public/images/livekit-safari-pinned-tab.svg"
+    },
+    {
+      "from": "src/styles/globals.css",
+      "to": "src/styles/globals.css"
+    }
+  ],
+  "env_required": []
+}

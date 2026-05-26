@@ -1,0 +1,17 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/app/custom/VideoConferenceClientImpl.tsx",
+      "to": "src/components/video-conference/custom/VideoConferenceClientImpl.tsx"
+    },
+    {
+      "from": "src/app/rooms/[roomName]/PageClientImpl.tsx",
+      "to": "src/components/video-conference/room/[roomName]/PageClientImpl.tsx"
+    }
+  ],
+  "env_required": [
+    "NEXT_PUBLIC_CONN_DETAILS_ENDPOINT",
+    "NEXT_PUBLIC_SHOW_SETTINGS_MENU"
+  ]
+}

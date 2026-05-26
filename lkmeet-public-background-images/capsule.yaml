@@ -1,0 +1,33 @@
+apiVersion: capsule.dev/v0.1
+kind: Capsule
+name: lkmeet-public-background-images
+version: 0.1.0
+type: library
+purpose:
+  summary: 'A collection of static image files intended for use as virtual backgrounds
+    in video conferencing applications. These are generic stock images that can be
+    reused.
+
+    '
+  owns:
+  - Static background image assets
+  does_not_own:
+  - Virtual background processing logic
+  - UI for selecting backgrounds
+interfaces:
+  provides:
+  - kind: library
+    name: Background Images
+    description: Static image files for virtual backgrounds.
+agent:
+  summary_for_ai: 'This capsule is a collection of static image files. Ensure image
+    quality and accessibility. No code changes are expected here.
+
+    '
+x-reuse:
+  notes: 'These are specific stock images. While generic in nature, a consumer might
+    want to replace them with their own curated set of background images.
+
+    '
+x-reconstruct:
+  install: install.json

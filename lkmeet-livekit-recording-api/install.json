@@ -1,0 +1,23 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/app/api/record/start/route.ts",
+      "to": "src/api/record/start/route.ts"
+    },
+    {
+      "from": "src/app/api/record/stop/route.ts",
+      "to": "src/api/record/stop/route.ts"
+    }
+  ],
+  "env_required": [
+    "LIVEKIT_API_KEY",
+    "LIVEKIT_API_SECRET",
+    "LIVEKIT_URL",
+    "S3_KEY_ID",
+    "S3_KEY_SECRET",
+    "S3_BUCKET",
+    "S3_ENDPOINT",
+    "S3_REGION"
+  ]
+}

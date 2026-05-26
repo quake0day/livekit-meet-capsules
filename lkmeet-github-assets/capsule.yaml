@@ -1,0 +1,34 @@
+apiVersion: capsule.dev/v0.1
+kind: Capsule
+name: lkmeet-github-assets
+version: 0.1.0
+type: library
+purpose:
+  summary: 'Contains various image assets primarily used for GitHub documentation,
+    README files, and potentially other project branding. These assets are specific
+    to the LiveKit Meet project''s visual identity.
+
+    '
+  owns:
+  - Branded images for documentation
+  does_not_own:
+  - Application UI assets
+  - Code
+interfaces:
+  provides:
+  - kind: library
+    name: GitHub Assets
+    description: Static image assets for GitHub documentation and branding.
+agent:
+  summary_for_ai: 'This capsule is a collection of static image files. Ensure all
+    images are correctly referenced in documentation or other assets. No code changes
+    are expected here.
+
+    '
+x-reuse:
+  notes: 'All assets are specific to the ''LiveKit Meet'' brand and will need to be
+    replaced with project-specific branding for reuse.
+
+    '
+x-reconstruct:
+  install: install.json
